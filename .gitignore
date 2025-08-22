@@ -1,0 +1,22 @@
+# Composer dependencies
+/vendor/
+composer.lock
+
+# PHPUnit cache and results
+.phpunit.result.cache
+
+# IDE / Editor stuff
+/.idea/
+/.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Cache
+.cache/

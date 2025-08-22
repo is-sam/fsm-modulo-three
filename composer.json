@@ -1,0 +1,17 @@
+{
+    "name": "issam/fsm-modulo-three",
+    "autoload": {
+        "psr-4": {
+            "Issam\\FsmModuloThree\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Issam M",
+            "email": "mejdoubi.issam@gmail.com"
+        }
+    ],
+    "require-dev": {
+        "phpunit/phpunit": "^12.3"
+    }
+}
